@@ -91,11 +91,17 @@ No Incluye:
 * Ingrediente: {id, nombre, unidad, costo_unitario}
 * Compra/Planificación: {id, fecha, recetas_asociadas, cantidad}
 
----
-* [Arquitectura – Inicial](./Arquitectura-Inicial)
-* [Arquitectura – Sprint 1](Arquitectura-Sprint-1)
-* [Arquitectura – Sprint 2](Arquitectura-Sprint-2)
-* [Arquitectura – Sprint 3](Arquitectura-Sprint-3)
+### 4.4 Vista de Despliegue (Modelo de Despliegue)
+### Infraestructura en AWS
+* EC2 para el backend (Docker + Spring Boot)
+* RDS para la base de datos Postgres
+* S3 para almacenamiento de imágenes/documentos
+### Protocolos de comunicación
+* HTTPS para APIs
+* JDBC para persistencia
+### Seguridad
+* Autenticación y autorización con JWT + Spring Security
+
 
 ---
 
