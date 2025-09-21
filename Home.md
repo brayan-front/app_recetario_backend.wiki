@@ -38,3 +38,4 @@ El backend será el núcleo de la solución, encargado de:
 
 ## 4. Estrategia de Arquitectura
 En esta sección encontrarás enlaces a las páginas hijas donde se documentará la arquitectura detallada por sprint:
+* [Arquitectura – Inicial](./Arquitectura-Inicial.md)
