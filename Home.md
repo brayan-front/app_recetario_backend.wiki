@@ -42,3 +42,8 @@ En esta sección encontrarás enlaces a las páginas hijas donde se documentará
 * [Arquitectura – Sprint 1](Arquitectura-Sprint-1)
 * [Arquitectura – Sprint 2](Arquitectura-Sprint-2)
 * [Arquitectura – Sprint 3](Arquitectura-Sprint-3)
+
+## 5. Historial de cambios
+| ID | Tipo | Tecnología | Cambio | Impacto | Decisión |
+|-|-|-|-|-|-|
+| C1 | REST Service  | API Django | Disponer servicios REST para apps móviles. | Ajuste de rutas para evitar conflictos. | Uso de API RestDjango y URL propias. |
