@@ -1,1 +1,0 @@
-Arquitectura del Sprint 1
