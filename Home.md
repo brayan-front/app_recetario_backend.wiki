@@ -1,3 +1,4 @@
+
 Bienvenidos a la wiki del proyecto Recetario.  
 Aquí encontrarás la información general del equipo, el contexto, los requerimientos y el control de cambios.  
 En el menú lateral encontrarás las páginas hijas con el detalle de la arquitectura por sprint.
