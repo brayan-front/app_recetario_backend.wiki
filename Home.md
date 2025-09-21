@@ -37,7 +37,54 @@ El backend será el núcleo de la solución, encargado de:
 
 
 ## 4. Estrategia de Arquitectura
-En esta sección encontrarás enlaces a las páginas hijas donde se documentará la arquitectura detallada por sprint:
+La estrategia de arquitectura para el proyecto contempla las siguientes vistas y modelos: **Vista de Contexto**, **Vista Funcional**, **Vista de Información** y **Vista de Despliegue**.
+### 4.1 Vista de Contexto (Modelo de Contexto)
+### Tipos de usuarios del sistema
+* Administrador de restaurante 
+* Chefs
+* Dueños de la cadena
+### Sistemas de información externos
+* Frontend Web (Angular)
+* Aplicación Móvil
+* AWS RDS (Postgres)
+### Frontera del sistema
+El backend gestiona:
+* Lógica de negocio
+* Seguridad
+* Persistencia
+* APIs REST
+No Incluye:
+* Interfaces gráficas
+* Reportes visuales
+
+### 4.2 Vista Funcional (Modelo Componente–Conector)
+### Componentes Principales
+* API Gateway / Controladores REST
+* Módulo de Gestión de Restaurantes
+* Módulo de Usuarios y Roles
+* Módulo de Recetas e Ingredientes
+* Módulo de Compras/Planificación 
+* Persistencia con JPA (Postgres)
+### Conectores fundamentales
+* HTTP/HTTPS (REST)
+* JDBC (Postgres)
+* AWS SDK
+
+### Responsabilidades (resumen)
+* API Gateway / Controladores REST: recibir peticiones y exponer servicios.
+* Gestión de Restaurantes: CRUD de restaurantes y datos asociados.
+* Usuarios y Roles: autenticación, autorización y gestión de perfiles.
+* Recetas e Ingredientes: CRUD de recetas, ingredientes y reglas de negocio.
+* Compras/Planificación: cálculo de compras y planificación semanal.
+* Persistencia: acceso a la base de datos y mapeo de entidades.
+
+### 4.3 Vista de Información (Modelo de Dominio)
+### Entidades principales
+* Restaurante: {id, nombre, dirección, contacto}
+* Usuario: {id, nombre, email, rol, restaurante_id}
+* Receta: {id, nombre, descripción, ingredientes, calorías, costo, estado}
+* Ingrediente: {id, nombre, unidad, costo_unitario}
+* Compra/Planificación: {id, fecha, recetas_asociadas, cantidad}
 * [Arquitectura – Inicial](./Arquitectura-Inicial)
 * [Arquitectura – Sprint 1](Arquitectura-Sprint-1)
 * [Arquitectura – Sprint 2](Arquitectura-Sprint-2)
