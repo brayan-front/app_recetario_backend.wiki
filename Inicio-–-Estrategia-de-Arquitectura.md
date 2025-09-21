@@ -35,3 +35,5 @@ El backend será el núcleo de la solución, encargado de:
 * Como administrador de restaurante, quiero **acceder a estadísticas de costos y consumo de ingredientes** para optimizar gastos.
 
 
+## 4. Estrategia de Arquitectura
+En esta sección encontrarás enlaces a las páginas hijas donde se documentará la arquitectura detallada por sprint:
