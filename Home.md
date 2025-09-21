@@ -5,9 +5,9 @@ En el menú lateral encontrarás las páginas hijas con el detalle de la arquite
 
 ## 1. Información del equipo de desarrollo
 
-| Proyecto | Recetario |
+| Proyecto | Grupo |
 |-|-|
-| Grupo | Backend 4201Software |
+| Recetario | Backend 4201Software |
 
 
 
