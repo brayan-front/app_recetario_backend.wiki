@@ -85,6 +85,8 @@ No Incluye:
 * Receta: {id, nombre, descripción, ingredientes, calorías, costo, estado}
 * Ingrediente: {id, nombre, unidad, costo_unitario}
 * Compra/Planificación: {id, fecha, recetas_asociadas, cantidad}
+
+---
 * [Arquitectura – Inicial](./Arquitectura-Inicial)
 * [Arquitectura – Sprint 1](Arquitectura-Sprint-1)
 * [Arquitectura – Sprint 2](Arquitectura-Sprint-2)
