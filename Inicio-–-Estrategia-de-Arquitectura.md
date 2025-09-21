@@ -10,5 +10,4 @@ En el menú lateral encontrarás las páginas hijas con el detalle de la arquite
 | Brayan Montilla Meza | Desarrollador Backend |
 | Julian Villa Alos | Desarrollador Backend |
 | Francisco Marulanda Jurado | Desarrollador Backend |
-
 |-|-|
