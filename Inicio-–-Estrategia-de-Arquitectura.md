@@ -4,6 +4,7 @@ En el menú lateral encontrarás las páginas hijas con el detalle de la arquite
 
 
 | Proyecto | Recetario |
+|-|-|
 | Grupo | Backend 4201Software |
 |-|-|
 | Nombre | Rol  |
